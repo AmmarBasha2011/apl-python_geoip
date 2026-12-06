@@ -1,0 +1,20 @@
+{
+  "name": "python_geoip",
+  "package": "python-geoip",
+  "version": "1.0.0",
+  "title": "مكتبة python_geoip — مكتبة geoip للغة APL للغة APL",
+  "description": "مكتبة geoip للغة APL. كلمات عربية للغة APL تلف حزمة geoip.",
+  "entry": "python_geoip_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-geoip"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "python_geoip"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-python_geoip"
+}
